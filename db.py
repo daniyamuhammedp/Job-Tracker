@@ -11,7 +11,7 @@ from mysql.connector import Error
 DB_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": "your_password_here",   # change this to your actual MySQL password
+    "password": "daniya@2004",   # change this to your actual MySQL password
     "database": "job_tracker"
 }
 
