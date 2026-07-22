@@ -11,7 +11,7 @@ from mysql.connector import Error
 DB_CONFIG = {
     "host": "localhost",
     "user": "root",
-    "password": "daniya@2004",   # change this to your actual MySQL password
+    "password": "your_password_here",   # change this to your actual MySQL password
     "database": "job_tracker"
 }
 
@@ -122,3 +122,4 @@ def run_query(query, params=None, fetch=False):
 if __name__ == "__main__":
     # Run this file directly once to set up your tables
     create_tables()
+
